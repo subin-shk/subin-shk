@@ -129,7 +129,9 @@
 ### 📈 Contribution Graph
 
 
-  [![subin-shk's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=subin-shk&theme=gotham&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<p align="center">
+  <a href="https://subin-shk.github.io/github-contribution-visualizer/"><img src="./contribution-world.svg" alt="subin-shk's GitHub contributions over the last 30 days as a mountain range" width="100%" /></a>
+</p>
 
 
 ---
