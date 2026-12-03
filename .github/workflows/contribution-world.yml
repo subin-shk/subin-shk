@@ -18,7 +18,7 @@ jobs:
         uses: subin-shk/github-contribution-visualizer@v1
         with:
           username: 'subin-shk'
-          options: 'style=mountains&range=30d&snow=0'
+          options: 'style=mountains&range=30d&snow=0&season=winter'
           output: 'contribution-world.svg'
 
       - name: Commit image
