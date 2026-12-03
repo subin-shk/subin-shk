@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
 
       - name: Render contribution graph
-        uses: subin-shk/github-contribution-visualizer@main
+        uses: subin-shk/github-contribution-visualizer@v1
         with:
           username: 'subin-shk'
           options: 'style=mountains&range=30d&snow=0'
