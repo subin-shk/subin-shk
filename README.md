@@ -130,7 +130,7 @@
 
 
 <p align="center">
-  <a href="https://subin-shk.github.io/github-contribution-visualizer/"><img src="./contribution-world.svg" alt="subin-shk's GitHub contributions over the last 30 days as a mountain range" width="100%" /></a>
+  <picture><img src="./contribution-world.svg" alt="subin-shk's GitHub contributions over the last 30 days as a mountain range" width="100%" /></picture>
 </p>
 
 
