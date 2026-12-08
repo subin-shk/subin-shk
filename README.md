@@ -1,16 +1,11 @@
-<table align="center">
-  <tr>
-    <td align="center" valign="middle" width="55%">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg">
-        <img src="./assets/wordmark-light.svg" alt="𝒮ubin" width="330">
-      </picture>
-    </td>
-    <td align="center" valign="middle" width="45%">
-      <img src="./assets/dev-sticker.webp" alt="Animated sticker of a developer typing, thinking, having an idea and relaxing" width="300">
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg">
+    <img src="./assets/wordmark-light.svg" alt="𝒮ubin" width="330" align="middle">
+  </picture>
+  &nbsp;&nbsp;&nbsp;
+  <img src="./assets/dev-sticker.webp" alt="Animated sticker of a developer typing, thinking, having an idea and relaxing" width="300" align="middle">
+</p>
 
 ### 📈 Contribution Graph
 
